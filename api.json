@@ -1,1 +1,4 @@
-{ not-json
+{
+    "apiBase":  "https://random-seal-aerial-residents.trycloudflare.com",
+    "updatedAt":  "2026-12-24T18:12:23.3942996Z"
+}
